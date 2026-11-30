@@ -5,6 +5,15 @@ on:
     branches:
       - main
       - track/*
+    paths:
+      - src/**
+      - lib/**
+      - charmcraft.yaml
+      - pyproject.toml
+      - uv.lock
+      - icon.svg
+      - LICENSE
+      - .github/workflows/release_arm64.yaml
 
 jobs:
   release-region-arm64:
