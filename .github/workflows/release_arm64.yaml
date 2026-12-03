@@ -6,7 +6,14 @@ on:
       - main
       - track/*
     paths:
-      - maas-region/**
+      - src/**
+      - lib/**
+      - charmcraft.yaml
+      - pyproject.toml
+      - uv.lock
+      - icon.svg
+      - LICENSE
+      - .github/workflows/release_arm64.yaml
 
 jobs:
   release-region-arm64:
@@ -17,6 +24,5 @@ jobs:
       actions: read
     secrets: inherit
     with:
-      working-directory: maas-region
       tag-prefix: maas-region
       integration-test-workflow-file: "integration_test_arm64.yaml"
